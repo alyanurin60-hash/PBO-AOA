@@ -94,7 +94,106 @@ Pemain memilih level pada layar awal dan dapat mengganti level lewat tombol Gant
 
 ### 3.1 Class Diagram
 
-![Class diagram Kafe AOA](docs/class_diagram_kafe_aoa.png)
+![Class diagram Kafe AOA]
+```mermaid
+classDiagram
+direction TB
+
+class Tk {
+    <<tkinter>>
+    tkinter
+}
+
+class AplikasiCapybara {
+    +kafe : Kafe
+    +suara : Suara
+    +level : str
+    -cache_gambar : dict
+    +pilih_level()
+    +mulai()
+    +detak()
+    +klik(menu)
+    +gambar()
+    +akhir()
+}
+
+class Suara {
+    -__bisu : bool
+    -__mode : str
+    +putar(nama)
+    +musik_mulai()
+    +musik_berhenti()
+    +ganti_bisu()
+}
+
+class Kafe {
+    +antrean : deque
+    -__uang : int
+    -__reputasi : int
+    +waktu : int
+    +dilayani : int
+    +uang() : int
+    +reputasi() : int
+    +ubah_reputasi(n)
+    +selesai() : bool
+    +detik() : list
+    +layani(menu) : str
+}
+
+class MENU {
+    dict nama_menu : harga
+}
+
+class Pelanggan {
+    <<abstract>>
+    +EMOJI, NAMA : str
+    +KESABARAN, DENDA_MARAH : int
+    -__sabar : int
+    #maks_sabar : int
+    +pesanan : list
+    +sisa_pesanan : list
+    +sabar() : int
+    +tunggu(detik)
+    +kurangi_sabar(n)
+    +marah() : bool
+    +hitung_tip(harga) : int
+}
+
+class Sabar {
+    KESABARAN = 22
+}
+
+class Terburu {
+    KESABARAN = 10
+    +hitung_tip(harga) : int
+}
+
+class VIP {
+    KESABARAN = 14
+    DENDA_MARAH = 2
+    +hitung_tip(harga) : int
+}
+
+Tk <|-- AplikasiCapybara
+AplikasiCapybara --> Kafe : mengelola
+AplikasiCapybara --> Suara : memakai
+Kafe "1" o-- "0..5" Pelanggan : antrean
+Pelanggan <|-- Sabar
+Pelanggan <|-- Terburu
+Pelanggan <|-- VIP
+Kafe ..> MENU : harga
+Pelanggan ..> MENU : pesanan
+
+style Tk fill:#e5e7eb,stroke:#6b7280,color:#111827
+style AplikasiCapybara fill:#dbeafe,stroke:#3b82f6,color:#111827
+style Suara fill:#ccfbf1,stroke:#0d9488,color:#111827
+style Kafe fill:#fef3c7,stroke:#d97706,color:#111827
+style MENU fill:#fee2e2,stroke:#dc2626,color:#111827
+style Pelanggan fill:#dcfce7,stroke:#16a34a,color:#111827
+style Sabar fill:#dcfce7,stroke:#16a34a,color:#111827
+style Terburu fill:#ffedd5,stroke:#ea580c,color:#111827
+style VIP fill:#ede9fe,stroke:#7c3aed,color:#111827
+```
 
 *Gambar 1. Class diagram Kafe AOA*
 
