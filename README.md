@@ -349,48 +349,6 @@ Suara bersifat opsional dan dapat dibisukan dengan tombol speaker atau tombol **
 4. Perhatikan bar kesabaran dan ekspresi capybara untuk menentukan kecepatan.
 5. Bertahan 90 detik tanpa kehabisan reputasi, lalu lihat pendapatan dan jumlah pelanggan.
 
-### 5.6 Screenshot Aplikasi
-
-![Layar pilih tingkat kesulitan](docs/screenshots/gambar-2-pilih-level.png)
-
-*Gambar 2. Layar pilih tingkat kesulitan (Easy, Normal, Hard)*
-
-![Awal permainan](docs/screenshots/gambar-3-awal-permainan.png)
-
-*Gambar 3. Awal permainan: antrean pelanggan, balon pesanan, dan petunjuk melayani pelanggan paling kiri*
-
-![VIP pergi marah](docs/screenshots/gambar-4-vip-marah.png)
-
-*Gambar 4. Pelanggan VIP pergi marah: reputasi berkurang 2 dan hati reputasi berkurang*
-
-![Pesanan 3 menu](docs/screenshots/gambar-5-pesanan-tiga-menu.png)
-
-*Gambar 5. Pesanan 3 menu dengan tanda centang pada menu yang sudah diberikan (sisa: Teh dan Kue)*
-
-![Sabar puas](docs/screenshots/gambar-6-sabar-puas.png)
-
-*Gambar 6. Pelanggan Sabar puas: pendapatan bertambah Rp28.000*
-
-![Menu salah](docs/screenshots/gambar-7-menu-salah.png)
-
-*Gambar 7. Menu salah: pelanggan VIP membutuhkan Roti, kesabaran berkurang 3*
-
-![Bar kesabaran](docs/screenshots/gambar-8-bar-kesabaran.png)
-
-*Gambar 8. Bar kesabaran berwarna (hijau, kuning, merah) beserta keterangan jenis pelanggan*
-
-![Sabar pergi marah](docs/screenshots/gambar-9-sabar-marah.png)
-
-*Gambar 9. Pelanggan Sabar pergi marah: reputasi berkurang 1*
-
-![Terburu puas](docs/screenshots/gambar-10-terburu-tip.png)
-
-*Gambar 10. Pelanggan Terburu puas dilayani cepat: pendapatan Rp20.000 termasuk tip Rp8.000*
-
-![Layar akhir](docs/screenshots/gambar-11-layar-akhir.png)
-
-*Gambar 11. Layar akhir permainan saat reputasi habis, dengan tombol Main Lagi dan Ganti Level*
-
 ## BAB VI Tantangan dan Solusi
 
 *Tabel 8. Tantangan dan solusi*
